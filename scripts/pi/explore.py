@@ -1,5 +1,3 @@
-# Exploration des reglages de la couche DVS de la Speck (samna).
-# Usage : python explore.py [mirror] [roi] [pool]
 import sys, time
 from statistics import mean
 import samna
