@@ -12,4 +12,6 @@ sleep 5
 python3 ~/speck_ros_node.py &
 ~/venv-speck/bin/python ~/speck_tracker2.py &
 sleep 3
+python3 ~/safety_stop.py &
+sleep 2
 python3 ~/speck_follow.py
